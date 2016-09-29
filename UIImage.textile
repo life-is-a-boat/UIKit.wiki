@@ -1,0 +1,10 @@
+Welcome to the UIKit wiki!
+
+1.UIImage 用于管理APP中的图片数据；
+2.支持底层平台的所有图片格式；
+3.UIImage 对象是不可变的，只能通过已存在的图片数据（存储介质中的图片文件、通过程序创建的图片数据）来创建UIImage对象
+4.一个image对象可以只包含一个image，也可以是动画中用到的一个image序列；
+5.UIImage 用法：UIImageView、
+
+
+
